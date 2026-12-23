@@ -2,16 +2,10 @@
 
 ## Meeting archive
 
-**Public demo.** The meeting and all materials below are fictional.
+Select a meeting title to view the slides, read the notes, and play the recording in your browser. The PowerPoint and Word links download the original files.
 
-### December 23, 2026 · Can you tell two scans apart?
+**Public demo.** This archive contains one fictional meeting. The example does not change the [ONDE specification](https://github.com/tmasse11/ONDE-format).
 
-Two scans of the same test piece share a date. This example shows how a sequence number can distinguish them.
-
-[Download slides (PowerPoint)](https://github.com/user-attachments/files/36775350/slides.pptx) · [Download notes (Word)](https://github.com/user-attachments/files/36775352/notes.docx)
-
-#### Sample recording
-
-This silent, 12-second clip shows both slides.
-
-https://github.com/user-attachments/assets/9f054ed2-301c-4806-a5ce-479ed68df0ca
+| Date | Meeting | Slides | Notes | Recording |
+| --- | --- | --- | --- | --- |
+| Dec 23, 2026 | [Can you tell two scans apart?](https://github.com/tmasse11/ONDE-format/wiki/2026-12-23-Sample-meeting) | [PowerPoint](https://github.com/user-attachments/files/36775350/slides.pptx) | [Word](https://github.com/user-attachments/files/36775352/notes.docx) | [Play 0:12](https://github.com/tmasse11/ONDE-format/wiki/2026-12-23-Sample-meeting#recording) |
